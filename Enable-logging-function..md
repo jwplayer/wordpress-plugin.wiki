@@ -11,7 +11,7 @@ function jwplayer_log( $line, $print_r = false ) {
 
 with this code:
 
-```
+```php
 function jwplayer_log( $line, $print_r = false ) {
   if (WP_DEBUG) {
     $msg = ( $print_r ) ? print_r( $msg, true ): $msg;
